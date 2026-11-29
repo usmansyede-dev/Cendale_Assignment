@@ -1,0 +1,62 @@
+[
+  {
+    "id": 101,
+    "slug": "how-to-attest-documents-in-dubai",
+    "date": "2024-05-12T10:00:00",
+    "title": { "rendered": "How to Attest Documents in Dubai" },
+    "excerpt": { "rendered": "<p>A simple guide to getting your certificates attested for use in the UAE.</p>" },
+    "content": { "rendered": "<p>Document attestation confirms that a certificate is genuine.</p><h2>Steps</h2><ul><li>Notary in home country</li><li>Ministry of External Affairs</li><li>UAE Embassy</li><li>MOFA in the UAE</li></ul><p>Most attestations take 5 to 10 working days.</p>" },
+    "featured_image": "https://picsum.photos/seed/attest/800/450",
+    "categories": ["Attestation"]
+  },
+  {
+    "id": 102,
+    "slug": "golden-visa-documents-checklist",
+    "date": "2024-06-03T09:30:00",
+    "title": { "rendered": "Golden Visa: Documents Checklist" },
+    "excerpt": { "rendered": "<p>Everything you need to prepare before applying for a UAE Golden Visa.</p>" },
+    "content": { "rendered": "<p>The Golden Visa is a long-term residence visa.</p><h2>You will need</h2><ul><li>Passport copy</li><li>Photo with white background</li><li>Proof of eligibility</li><li>Medical fitness certificate</li></ul>" },
+    "featured_image": "https://picsum.photos/seed/visa/800/450",
+    "categories": ["Visa"]
+  },
+  {
+    "id": 103,
+    "slug": "trade-license-renewal-guide",
+    "date": "2024-07-18T14:15:00",
+    "title": { "rendered": "Trade License Renewal &#8211; A Quick Guide" },
+    "excerpt": { "rendered": "<p>Renew your free zone trade license on time and avoid fines.</p>" },
+    "content": { "rendered": "<p>Free zone trade licenses must be renewed every year.</p><p>Start the process at least 30 days before expiry so you have time to fix any missing documents.</p>" },
+    "featured_image": "https://picsum.photos/seed/license/800/450",
+    "categories": ["Business Setup"]
+  },
+  {
+    "id": 104,
+    "slug": "translating-legal-documents",
+    "date": "2024-08-05T11:00:00",
+    "title": { "rendered": "Translating Legal Documents for UAE Courts" },
+    "excerpt": { "rendered": "<p>When you need a certified legal translation and how to get one.</p>" },
+    "content": { "rendered": "<p>UAE courts and ministries accept Arabic documents only.</p><p>A certified legal translator must stamp each page of the translation.</p>" },
+    "featured_image": "https://picsum.photos/seed/translate/800/450",
+    "categories": ["Translation"]
+  },
+  {
+    "id": 105,
+    "slug": "emirates-id-renewal-steps",
+    "date": "2024-09-21T08:45:00",
+    "title": { "rendered": "Emirates ID Renewal in 4 Steps" },
+    "excerpt": { "rendered": "<p>The fastest way to renew your Emirates ID without visiting an office.</p>" },
+    "content": { "rendered": "<p>You can renew your Emirates ID online.</p><ol><li>Apply on the ICP website or app</li><li>Pay the fee</li><li>Book biometrics if asked</li><li>Collect the card by courier</li></ol>" },
+    "featured_image": "https://picsum.photos/seed/emiratesid/800/450",
+    "categories": ["Visa"]
+  },
+  {
+    "id": 106,
+    "slug": "company-documents-for-bank-account",
+    "date": "2024-10-10T16:20:00",
+    "title": { "rendered": "Company Documents Banks Ask For" },
+    "excerpt": { "rendered": "<p>Opening a corporate bank account in the UAE? Have these ready.</p>" },
+    "content": { "rendered": "<p>Banks check every company carefully before opening an account.</p><ul><li>Trade license</li><li>Memorandum of Association</li><li>Shareholder passports</li><li>Business plan</li></ul>" },
+    "featured_image": null,
+    "categories": ["Business Setup"]
+  }
+]
