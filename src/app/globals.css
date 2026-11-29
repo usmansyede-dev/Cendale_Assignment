@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+/* ---------- Design tokens ---------- */
+:root {
+  --paper: #f7f4ee;
+  --surface: #fffdf9;
+  --ink: #1c1917;
+  --muted: #6b645b;
+  --line: #e5ddd1;
+  --accent: #a8431e;
+  --accent-strong: #8a3415;
+  --accent-soft: #f4e6dc;
+  --success: #2f6b4f;
+  --success-soft: #e3efe7;
+  --danger: #b42318;
+  --danger-soft: #fbe9e7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #13110e;
+    --surface: #1b1814;
+    --ink: #f1ebe2;
+    --muted: #a69d90;
+    --line: #2f2a24;
+    --accent: #e27c52;
+    --accent-strong: #f0956f;
+    --accent-soft: #33211a;
+    --success: #7cc4a0;
+    --success-soft: #17271f;
+    --danger: #f2877b;
+    --danger-soft: #2e1714;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-newsreader), ui-serif, Georgia, serif;
+}
+
+/* ---------- Base ---------- */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--paper);
+    color: var(--ink);
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  ::selection {
+    background-color: var(--accent-soft);
+    color: var(--ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* Hide the browser's own clear button; the search box has a custom one. */
+  input[type="search"]::-webkit-search-cancel-button {
+    appearance: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- WordPress content ---------- */
+/* content.rendered is plain HTML without classes, so it is styled by element. */
+@layer components {
+  .wp-content {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: var(--ink);
+  }
+
+  .wp-content > * + * {
+    margin-top: 1.25em;
+  }
+
+  .wp-content > p:first-child {
+    font-size: 1.25rem;
+    line-height: 1.7;
+  }
+
+  .wp-content h2,
+  .wp-content h3,
+  .wp-content h4 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+    margin-top: 2em;
+  }
+
+  .wp-content h2 {
+    font-size: 1.875rem;
+  }
+
+  .wp-content h3 {
+    font-size: 1.5rem;
+  }
+
+  .wp-content h2 + *,
+  .wp-content h3 + * {
+    margin-top: 0.75em;
+  }
+
+  .wp-content ul,
+  .wp-content ol {
+    padding-left: 1.4em;
+  }
+
+  .wp-content ul {
+    list-style: disc;
+  }
+
+  .wp-content ol {
+    list-style: decimal;
+  }
+
+  .wp-content li {
+    padding-left: 0.35em;
+  }
+
+  .wp-content li + li {
+    margin-top: 0.5em;
+  }
+
+  .wp-content li::marker {
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .wp-content a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+
+  .wp-content a:hover {
+    color: var(--accent-strong);
+  }
+
+  .wp-content strong {
+    font-weight: 600;
+  }
+
+  .wp-content blockquote {
+    border-left: 3px solid var(--accent);
+    padding-left: 1.25em;
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  .wp-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 1rem;
+  }
+
+  .wp-content hr {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 2.5em 0;
+  }
+}
